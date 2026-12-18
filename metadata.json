@@ -1,0 +1,35 @@
+{
+  "KPackageStructure": "Plasma/Wallpaper",
+  "KPlugin": {
+    "Id": "org.rabbitlabs.matrixdigitalrain",
+    "Name": "Matrix Digital Rain - Enhanced Edition",
+    "Description": "Enhanced Matrix digital rain wallpaper with configurable animation frequency, power management and appearance presets.",
+    "Icon": "preferences-desktop-screensaver",
+    "ServiceTypes": [
+      "Plasma/Wallpaper"
+    ],
+    "Authors": [
+      {
+        "Name": "a.key",
+        "Email": "a.key@moronet.pl"
+      },
+      {
+        "Name": "Rezmason"
+      },
+      {
+        "Name": "Arek"
+      },
+      {
+        "Name": "Matthias Gröger (Rabbit Labs)"
+      }
+    ],
+    "Version": "1.0.0",
+    "License": "MIT",
+    "FormFactors": [
+      "desktop",
+      "tablet"
+    ],
+    "EnabledByDefault": true
+  },
+  "X-Plasma-API-Minimum-Version": "6.8.4"
+}
